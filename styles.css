@@ -234,7 +234,8 @@ input[type=range]::-moz-range-thumb{width:22px;height:34px;border-radius:3px;bac
   .sill{bottom:0;bottom:calc(100lvh - 100svh)}
   .inside-text{bottom:90px;bottom:calc(84px + 100lvh - 100svh)}
   .hero{height:340vh}
-  .shot-img img{left:-25.3vw;top:calc(96px + 12.2vw);width:138.8vw}
+  .shot-img img{left:-4.3vw;top:calc(112px + 19.6vw);width:109vw;-webkit-mask-image:linear-gradient(transparent 9%,#000 18%);mask-image:linear-gradient(transparent 9%,#000 18%)}
+  .shot-img{background:linear-gradient(transparent 60%,#d9dce2 60%)}
   .huge{font-size:clamp(40px,11.6vw,88px)}
   .room{position:absolute;inset:0;will-change:transform}
 .room video,.room .room-end{opacity:0}
@@ -256,9 +257,10 @@ input[type=range]::-moz-range-thumb{width:22px;height:34px;border-radius:3px;bac
   .steps p,.steps li.on p{max-height:none;padding:0}
   .steps li.on button,.steps li.on p{opacity:1;visibility:visible}
   /* фото кадрируем по дому: он виден целиком от стены до стены */
-  .planks-pic{top:64px;bottom:auto;height:max(45vh,min(83.7vw,100vh - 290px));height:max(45svh,min(83.7vw,100svh - 290px))}
-  .planks-pic>img{object-position:53.4% 45%}
-  .planks-text{top:calc(64px + max(45vh,min(83.7vw,100vh - 290px)));top:calc(64px + max(45svh,min(83.7vw,100svh - 290px)));bottom:57px;bottom:calc(57px + 100lvh - 100svh);grid-template-columns:1fr;align-content:center;gap:14px;padding:12px var(--pad)}
+  .planks .stage{top:64px;height:calc(100vh - 64px);height:calc(100lvh - 64px)}
+  .planks-pic{top:0;bottom:auto;height:max(190px,min(75.5vw,100vh - 290px));height:max(190px,min(75.5vw,100svh - 290px))}
+  .planks-pic>img{object-position:55.7% 45%}
+  .planks-text{top:max(190px,min(75.5vw,100vh - 290px));top:max(190px,min(75.5vw,100svh - 290px));bottom:57px;bottom:calc(57px + 100lvh - 100svh);grid-template-columns:1fr;align-content:center;gap:14px;padding:12px var(--pad)}
   .planks-text h2{font-size:clamp(28px,min(10.4vw,5.4vh),64px)}
   .planks-text h2 span{white-space:nowrap}
   .panes{flex-direction:column;height:auto;gap:8px;padding:8px}
