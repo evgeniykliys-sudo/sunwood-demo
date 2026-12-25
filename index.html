@@ -9,7 +9,8 @@
 <meta name="theme-color" content="#abc0d7">
 <link rel="icon" href="media/favicon.png">
 <link rel="preload" as="font" type="font/woff2" href="media/finlandica-cyrillic-wght-normal.woff2" crossorigin>
-<link rel="preload" as="image" href="media/day.webp" fetchpriority="high">
+<link rel="preload" as="image" href="media/scene-day.webp" media="(min-width:901px)" fetchpriority="high">
+<link rel="preload" as="image" href="media/scene-day-m.webp" media="(max-width:900px)" fetchpriority="high">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -34,13 +35,12 @@
 <main>
 <section id="hero" class="hero" data-tone="sky">
   <div class="stage">
-    <div class="shot" id="shot">
-      <img class="ext" src="media/top-day.webp" width="1920" height="232" alt="">
-      <img class="ext ext-n" src="media/top-dusk.webp" width="1920" height="232" alt="">
-      <img class="shot-img" src="media/day.webp" width="1920" height="1080" alt="Каркасный дом SUNWOOD с деревянным фасадом зимой" fetchpriority="high">
-      <video id="dusk" muted playsinline preload="auto" tabindex="-1" aria-hidden="true"></video>
-      <video id="loop" muted playsinline loop preload="none" tabindex="-1" aria-hidden="true"></video>
-    </div>
+    <picture class="shot-img">
+      <source media="(max-width:900px)" srcset="media/scene-day-m.webp">
+      <img src="media/scene-day.webp" width="3120" height="1400" alt="Каркасный дом SUNWOOD с деревянным фасадом зимой" fetchpriority="high">
+    </picture>
+    <canvas id="shot" class="shot" role="img" aria-label="Каркасный дом SUNWOOD зимой: темнеет, в окнах загорается свет"></canvas>
+    <canvas id="snow" class="shot" aria-hidden="true"></canvas>
     <h1 class="h1"><span>Строительство деревянных домов</span> <span>под ключ в Москве</span> <span>и Московской области</span></h1>
 
     <form class="sill js-form" data-from="hero" novalidate>
@@ -149,7 +149,10 @@
 </section>
 
 <section id="estimate" class="est" data-tone="dark">
-  <video id="estVideo" muted playsinline preload="none" poster="media/est.webp" tabindex="-1" aria-hidden="true"></video>
+  <div class="est-pic" id="estPic" aria-hidden="true">
+    <img src="media/est-off.webp" width="1920" height="1080" alt="" loading="lazy">
+    <img class="est-on" src="media/est-on.webp" width="1920" height="1080" alt="" loading="lazy">
+  </div>
   <form class="est-form js-form" data-from="estimate" novalidate>
     <h2>Осталось зажечь свет</h2>
     <p class="est-lead">Три ответа и телефон. Перезвоним с предварительным расчётом.</p>
